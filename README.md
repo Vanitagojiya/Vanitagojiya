@@ -12,4 +12,3 @@ Software engineer with 3.5 years of experience in web development and QA. I now 
 ## Projects
 
 - [verified-effect](https://github.com/Vanitagojiya/verified-effect): checks whether an AI agent's tool call really changed what it claimed
-- [NLP](https://github.com/Vanitagojiya/NLP): Jupyter notebooks on natural language processing
